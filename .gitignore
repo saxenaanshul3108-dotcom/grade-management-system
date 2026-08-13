@@ -1,0 +1,15 @@
+# Database
+grades.db
+
+# Generated reports/charts
+exports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
